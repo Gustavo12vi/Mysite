@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DI PAOLA SOLUCIONES S.R.L.</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: "Times New Roman", Times, serif;
+            color: #fff;
+            background-color: #111;
+        }
+        section {
+            padding: 100px 10%;
+        }
+        h1, h2, h3 {
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        h1 {
+            font-size: 56px;
+        }
+        h2 {
+            font-size: 42px;
+            color: #f1c40f;
+        }
+        p {
+            font-size: 22px;
+            line-height: 1.7;
+            max-width: 1000px;
+        }
+        .hero {
+            position: relative;
+            background: url('https://images.unsplash.com/photo-1521791055366-0d553872125f') center/cover no-repeat;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.6);
+            z-index: 1;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 2;
+        }
+        .hero button {
+            margin-top: 40px;
+            padding: 15px 40px;
+            font-size: 20px;
+            background-color: #f1c40f;
+            color: #111;
+            border: none;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .hero button:hover {
+            background-color: #fff;
+        }
+        .services {
+            display: flex;
+            flex-direction: column;
+            gap: 80px;
+        }
+        .service-item {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+        }
+        .service-item img {
+            width: 45%;
+            border-radius: 10px;
+        }
+        .service-text {
+            width: 50%;
+        }
+        .advantages, .process {
+            display: flex;
+            gap: 60px;
+            flex-wrap: wrap;
+        }
+        .advantage, .step {
+            flex: 1;
+            min-width: 300px;
+        }
+        .contact {
+            height: 100vh;
+            background: url('https://images.unsplash.com/photo-1503387762-592deb58ef4e') center/cover no-repeat;
+            position: relative;
+        }
+        .contact::after {
+            content: "";
+            position: absolute;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,0.7);
+        }
+        .contact-content {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100%;
+            text-align: center;
+        }
+        form {
+            margin-top: 30px;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            width: 400px;
+            max-width: 90%;
+        }
+        input, textarea {
+            padding: 15px;
+            font-size: 18px;
+            border: none;
+            border-radius: 5px;
+            outline: none;
+        }
+        button.submit {
+            background-color: #f1c40f;
+            color: #111;
+            cursor: pointer;
+            font-size: 20px;
+            padding: 15px;
+            border: none;
+            transition: 0.3s;
+        }
+        button.submit:hover {
+            background-color: #fff;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>DI PAOLA SOLUCIONES S.R.L.</h1>
+            <p style="font-size:24px; max-width:900px; margin:auto;">
+                Brindamos servicios integrales en consultoría inmobiliaria y soporte empresarial, ayudando a nuestros clientes a optimizar recursos, tomar decisiones estratégicas y potenciar sus operaciones con visión a largo plazo.
+            </p>
+            <button onclick="document.getElementById('contacto').scrollIntoView({behavior: 'smooth'})">Contáctanos</button>
+        </div>
+    </section>
+
+    <!-- 2. SOBRE NOSOTROS -->
+    <section id="nosotros">
+        <h2>Quiénes Somos</h2>
+        <p>
+            En <strong>DI PAOLA SOLUCIONES S.R.L.</strong> nos especializamos en ofrecer soluciones personalizadas para empresas que buscan crecer de manera sostenible. 
+            Nuestro equipo combina experiencia en gestión empresarial, asesoría financiera y consultoría inmobiliaria para ofrecer estrategias prácticas y efectivas. 
+            Trabajamos codo a codo con nuestros clientes, entendiendo sus objetivos y adaptando cada servicio a su realidad particular. 
+            Creemos que el verdadero valor se construye con transparencia, conocimiento y compromiso constante. 
+            Nuestra meta es convertirnos en el socio estratégico que acompañe el desarrollo y expansión de cada negocio que confía en nosotros.
+        </p>
+    </section>
+
+    <!-- 3. SERVICIOS -->
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+        <div class="services">
+            <div class="service-item">
+                <div class="service-text">
+                    <h3>Asesoría Empresarial Integral</h3>
+                    <p>
+                        Ofrecemos análisis y optimización de procesos internos, gestión de recursos y planificación estratégica. 
+                        Nuestro objetivo es mejorar la eficiencia operativa de las empresas, potenciando la rentabilidad y el crecimiento sostenido.
+                    </p>
+                </div>
+                <img src="https://images.unsplash.com/photo-1695796007454-e8799e5a5239?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&q=80&w=1331" alt="Asesoría Empresarial">
+            </div>
+
+            <div class="service-item">
+                <div class="service-text">
+                    <h3>Consultoría Inmobiliaria</h3>
+                    <p>
+                        Acompañamos a nuestros clientes en la compra, venta y gestión de propiedades comerciales y residenciales. 
+                        Brindamos asesoramiento estratégico basado en estudios de mercado y oportunidades de inversión sólidas.
+                    </p>
+            </div>
+
+            <div class="service-item">
+                <div class="service-text">
+                    <h3>Servicios de Outsourcing Administrativo</h3>
+                    <p>
+                        Externalizamos procesos administrativos, contables y financieros, permitiendo que las empresas se concentren en su negocio principal. 
+                        Garantizamos eficiencia, cumplimiento normativo y confidencialidad absoluta.
+                    </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. VENTAJAS -->
+    <section id="ventajas">
+        <h2>Por Qué Elegirnos</h2>
+        <div class="advantages">
+            <div class="advantage">
+                <h3>Experiencia y Profesionalismo</h3>
+                <p>
+                    Contamos con un equipo multidisciplinario con amplia trayectoria en negocios, finanzas e inmuebles, garantizando soluciones fundamentadas y efectivas.
+                </p>
+            </div>
+            <div class="advantage">
+                <h3>Atención Personalizada</h3>
+                <p>
+                    Cada cliente recibe un enfoque a medida. Escuchamos, analizamos y diseñamos estrategias adaptadas a cada necesidad concreta.
+                </p>
+            </div>
+            <div class="advantage">
+                <h3>Compromiso y Transparencia</h3>
+                <p>
+                    Construimos relaciones de largo plazo basadas en confianza, comunicación clara y resultados medibles.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. PROCESO -->
+    <section id="proceso">
+        <h2>Nuestro Proceso de Trabajo</h2>
+        <div class="process">
+            <div class="step">
+                <h3>1. Diagnóstico</h3>
+                <p>
+                    Analizamos la situación actual del cliente, identificando fortalezas, debilidades y oportunidades clave.
+                </p>
+            </div>
+            <div class="step">
+                <h3>2. Estrategia</h3>
+                <p>
+                    Diseñamos un plan de acción detallado con objetivos medibles, plazos realistas y soluciones adaptadas al entorno del cliente.
+                </p>
+            </div>
+            <div class="step">
+                <h3>3. Implementación y Seguimiento</h3>
+                <p>
+                    Ejecutamos el plan y acompañamos cada etapa, evaluando resultados y ajustando estrategias según la evolución del proyecto.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACTO -->
+    <section class="contact" id="contacto">
+        <div class="contact-content">
+            <h2>Conéctate con Nosotros</h2>
+            <p>
+                Queremos escuchar tu proyecto y ayudarte a llevarlo al siguiente nivel. 
+                Escríbenos y nuestro equipo te responderá a la brevedad para ofrecerte una propuesta adaptada a tus necesidades.
+            </p>
+            <p style="margin-top:20px;">📧 <strong>info@dipaolasoluciones.team</strong><br>
+            📍 Montes De Oca Manuel 587 Piso 23 Dto D, Ciudad de Buenos Aires 1270</p>
+
+            <form>
+                <input type="text" placeholder="Nombre Completo" required>
+                <input type="email" placeholder="Correo Electrónico" required>
+                <textarea rows="5" placeholder="Mensaje"></textarea>
+                <button class="submit" type="submit">Enviar Mensaje</button>
+            </form>
+        </div>
+    </section>
+
+</body>
+</html>
